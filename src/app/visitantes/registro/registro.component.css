@@ -1,0 +1,65 @@
+
+.header-container {
+  display: flex;
+  flex-direction: column; /* Apila la imagen y el título verticalmente */
+  align-items: center; /* Centra horizontalmente el contenido (imagen y texto) */
+  margin: 30px 0; /* Espaciado superior e inferior */
+  padding: 0 15px; 
+}
+
+/* Estilos específicos para la imagen */
+.header-image {
+  max-width: 150px; /* Define un tamaño máximo para el logo */
+  height: auto;
+  margin-bottom: 15px; /* Espacio entre la imagen y el título H1 */
+}
+
+
+.camera-section {
+    margin-top: 20px;
+    padding-bottom: 20px;
+}
+
+.camera-control {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.camera-label {
+    margin-bottom: 10px;
+    color: var(--color-primario);
+    font-weight: 500;
+}
+
+.preview-container {
+    width: 100%;
+    max-width: 400px; /* Tamaño máximo para el preview */
+    margin: 15px 0;
+    border: 2px solid var(--color-secundario);
+    border-radius: 4px;
+    overflow: hidden;
+    background-color: #eee;
+    min-height: 300px; /* Altura mínima para el área de previsualización */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.video-preview, .image-preview {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Asegura que el video/imagen cubra el contenedor */
+}
+
+.placeholder-message {
+    color: #888;
+    font-size: 1.1em;
+    padding: 20px;
+    text-align: center;
+}
+
+.camera-button, .capture-button {
+    margin-bottom: 10px;
+    width: 100%;
+}

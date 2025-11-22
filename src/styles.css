@@ -1,1 +1,107 @@
 /* You can add global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+/* Definición de Variables CSS (Buena práctica para colores) */
+:root {
+    --color-primario: #2e578c;
+    --color-secundario: #cccccc;
+    --color-terciario: #a9784e;
+    --color-fondo-claro: #f8f8f8;
+}
+
+/* 1. Estilos Globales de Encabezado */
+.header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 30px 0;
+}
+
+.header-image {
+    max-width: 150px;
+    height: auto;
+    margin-bottom: 15px;
+    /* Aplicar un borde sutil con el color secundario para definir el logo */
+
+}
+
+.header-container h1 {
+    font-size: 28px;
+    color: var(--color-primario); /* Título principal en color primario */
+    font-weight: 600;
+}
+
+/* 2. Estilos de la Tarjeta (Card) */
+.registro-card {
+    max-width: 800px;
+    margin: 40px auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra suave para profundidad */
+    background-color: white; 
+}
+
+.card-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--color-primario); /* Título de la tarjeta en primario */
+}
+
+.registro-card mat-card-subtitle {
+    color: #666; /* Texto sutil */
+}
+
+.icon-primary {
+    color: var(--color-terciario); /* Ícono de énfasis en color terciario */
+}
+
+/* 3. Estilos de Formulario y Layout (Grid) */
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-bottom: 10px;
+}
+
+.full-width {
+    width: 100%;
+}
+
+/* 4. Estilos de Botón (Aplicación de color primario/terciario) */
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.primary-button {
+    background-color: var(--color-primario) !important;
+    color: white !important;
+    font-weight: 600;
+    padding: 8px 20px;
+    transition: background-color 0.3s ease;
+}
+
+/* Efecto hover (mejora UX, usa el terciario como acento al interactuar) */
+.primary-button:hover:not([disabled]) {
+    background-color: var(--color-terciario) !important;
+}
+
+/* 5. Separador (Divider) */
+.divider {
+    border-top-color: var(--color-secundario); /* Usamos el gris para la separación sutil */
+    margin: 20px 0;
+}
+
+/* 6. Mejoras en Form Fields (para hacer el gris secundario más prominente) */
+/* Esto puede requerir configuración en el archivo global de estilos o un theme personalizado */
+/* Si usas 'outline', el borde por defecto ya es sutil. */
+/* Si necesitas forzar el color de error y enfoque: */
+.mat-form-field.mat-focused .mat-form-field-ripple {
+    background-color: var(--color-primario) !important;
+}
+
+.mat-form-field.mat-focused .mat-form-field-label {
+    color: var(--color-primario) !important;
+}

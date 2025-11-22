@@ -1,0 +1,63 @@
+/* 1. Contenedor y Centrado */
+.success-container {
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center; /* Centrado vertical */
+    min-height: 80vh; /* Ocupa casi toda la altura visible */
+    padding: 20px;
+    background-color: var(--color-fondo-claro, #f8f8f8); /* Fondo muy claro */
+}
+
+/* 2. Estilos de la Tarjeta */
+.success-card {
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    padding: 30px 20px;
+    border-top: 5px solid var(--color-terciario); /* Borde superior de énfasis */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); /* Sombra más pronunciada para destacarse */
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 3. Ícono de Éxito */
+.success-icon {
+    font-size: 6rem; /* Ícono grande y visible */
+    width: 6rem;
+    height: 6rem;
+    color: var(--color-terciario); /* Color terciario como acento positivo */
+    margin-bottom: 15px;
+}
+
+/* 4. Tipografía */
+.title-primary {
+    color: var(--color-primario);
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.message-text {
+    font-size: 1.1em;
+    color: #555;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* 5. Botón de Acción */
+.btn-primary {
+    background-color: var(--color-primario);
+    color: white;
+    font-weight: 600;
+    padding: 10px 25px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover: usa el terciario al interactuar para reforzar el feedback */
+.btn-primary:hover {
+    background-color: var(--color-terciario) !important; 
+}

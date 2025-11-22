@@ -1,0 +1,11 @@
+.mat-dialog-content p {
+    /* 1. Asegura que el texto se centre dentro del párrafo */
+    text-align: center; 
+    
+    /* 2. Asegura que el párrafo ocupe todo el ancho disponible 
+          dentro del contenedor Flexbox para que el centrado funcione */
+    width: 100%; 
+    
+    /* 3. Ajuste de márgenes si es necesario */
+    margin: 0; 
+}

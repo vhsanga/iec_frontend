@@ -1,0 +1,70 @@
+/* 1. Contenedor y Centrado Global (UX/UI) */
+.portal-container {
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center; /* Centrado vertical */
+    min-height: 90vh; /* Ocupa casi toda la altura visible del viewport */
+    background-color: var(--color-fondo-claro); 
+    padding: 20px;
+}
+
+/* 2. Estilos de la Tarjeta */
+.welcome-card {
+    max-width: 500px; /* Tamaño moderado, fácil de escanear */
+    width: 100%;
+    text-align: center;
+    padding: 40px 30px;
+    border-radius: 12px; /* Esquinas suaves */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); /* Sombra elegante */
+}
+
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 3. Logo */
+.logo-wrapper {
+    margin-bottom: 25px;
+    /* Aplicar un borde sutil para enmarcar el logo, usando el terciario */
+    padding: 10px;
+    line-height: 0; /* Eliminar espacio bajo la imagen */
+}
+
+.main-logo {
+    max-width: 120px; /* Tamaño visible y central */
+    height: auto;
+    display: block;
+}
+
+/* 4. Tipografía */
+.welcome-title {
+    color: var(--color-primario);
+    font-size: 1.8em;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.welcome-message {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+/* 5. Botón de Acción (UX: Botón destacado en color primario) */
+.btn-primary {
+    background-color: var(--color-primario);
+    color: white;
+    font-weight: 600;
+    padding: 12px 30px; /* Botón grande y fácil de tocar (mobile-friendly) */
+    font-size: 1.1em;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-terciario) !important; /* Acento terciario en hover */
+    transform: translateY(-2px); /* Pequeño efecto de elevación (UX) */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
